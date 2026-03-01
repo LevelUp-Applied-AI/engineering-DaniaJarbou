@@ -28,3 +28,21 @@ source .venv/bin/activate   # Mac/Linux
 # or: source .venv/Scripts/activate  (Windows Git Bash)
 pip install -r requirements-prework.txt
 ```
+
+## How to run
+
+Follow these steps to set up and run the project:
+
+1. **Set up the environment**  
+   - Navigate to the project root directory.  
+   - Activate the environment or install dependencies according to the project setup.  
+     *(e.g., Python: `source .venv/bin/activate`)*
+
+2. **Run the code**  
+   - Execute the main program using the appropriate command for your project.  
+     *(e.g., Python: `python main.py`)*  
+   - Ensure you are in the correct directory as required by the project structure.
+
+3. **Confirm success**  
+   - Check that the program runs without errors.  
+   - Verify that the expected output or behavior occurs (e.g., console messages, logs, UI changes).
